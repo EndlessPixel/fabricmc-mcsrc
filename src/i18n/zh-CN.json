@@ -397,5 +397,22 @@
   "Enigma mappings": "Enigma 映射",
   "Failed to save javadoc. Your draft has been kept; reopen the editor to retry.": "保存 Javadoc 失败。草稿已保留，请重新打开编辑器重试。",
   "Show decompiled code. This file changed only in bytecode.": "显示反编译代码。此文件仅在字节码层面发生变化。",
-  "Show bytecode. This file changed only in bytecode.": "显示字节码。此文件仅在字节码层面发生变化。"
+  "Show bytecode. This file changed only in bytecode.": "显示字节码。此文件仅在字节码层面发生变化。",
+  "Save the current Javadoc changes before continuing.": "在继续之前，请先保存当前的 Javadoc 修改。",
+  "Select an Unpick file": "请选择一个 Unpick 文件",
+  "Enter a valid file name.": "请输入有效的文件名。",
+  "Enter a valid folder name.": "请输入有效的文件夹名。",
+  "Save or discard unsaved changes first.": "请先保存或放弃未保存的修改。",
+  "Unable to reload Javadoc from disk.": "无法从磁盘重新加载 Javadoc。",
+  "New folder": "新建文件夹",
+  "Rename file": "重命名文件",
+  "Select top level": "选择顶层",
+  "Folder name": "文件夹名",
+  "Cancel": "取消",
+  "Rename Unpick folder name": "重命名 Unpick 文件夹名称",
+  "Rename Unpick file name": "重命名 Unpick 文件名称",
+  "New Unpick folder name": "新建 Unpick 文件夹名称",
+  "Save folder": "保存文件夹",
+  "Save file": "保存文件",
+  "Create folder": "创建文件夹"
 }

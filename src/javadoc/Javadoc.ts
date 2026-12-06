@@ -92,6 +92,6 @@ function getJavadocTarget(token: Token): JavadocTarget | null {
     }
 }
 
-function publishJavadocChange() {
+export function publishJavadocChange() {
     javadocRevision.next(javadocRevision.value + 1);
 }

@@ -397,5 +397,22 @@
   "Enigma mappings": "Enigma mappings",
   "Failed to save javadoc. Your draft has been kept; reopen the editor to retry.": "Failed to save javadoc. Your draft has been kept; reopen the editor to retry.",
   "Show decompiled code. This file changed only in bytecode.": "Show decompiled code. This file changed only in bytecode.",
-  "Show bytecode. This file changed only in bytecode.": "Show bytecode. This file changed only in bytecode."
+  "Show bytecode. This file changed only in bytecode.": "Show bytecode. This file changed only in bytecode.",
+  "Save the current Javadoc changes before continuing.": "Save the current Javadoc changes before continuing.",
+  "Select an Unpick file": "Select an Unpick file",
+  "Enter a valid file name.": "Enter a valid file name.",
+  "Enter a valid folder name.": "Enter a valid folder name.",
+  "Save or discard unsaved changes first.": "Save or discard unsaved changes first.",
+  "Unable to reload Javadoc from disk.": "Unable to reload Javadoc from disk.",
+  "New folder": "New folder",
+  "Rename file": "Rename file",
+  "Select top level": "Select top level",
+  "Folder name": "Folder name",
+  "Cancel": "Cancel",
+  "Rename Unpick folder name": "Rename Unpick folder name",
+  "Rename Unpick file name": "Rename Unpick file name",
+  "New Unpick folder name": "New Unpick folder name",
+  "Save folder": "Save folder",
+  "Save file": "Save file",
+  "Create folder": "Create folder"
 }
